@@ -64,8 +64,8 @@ cannot shrink unnoticed.
 
 ## Used by
 
-- `apps/gateway` — config fields that hold credentials, and the outbound
-  `notifications/message` redactor built on `redact_credentials_with`.
+- `apps/gateway` — config fields that hold credentials, and the
+  outbound-notification redactor built on `redact_credentials_with`.
 - `mcpg-plugin-observability-audit` — redacts tool arguments and results before
   they reach an audit sink, through the same walk.
 - `mcpg-backend-llm-shared` and the LLM backend plugins (`openai`, `anthropic`,
